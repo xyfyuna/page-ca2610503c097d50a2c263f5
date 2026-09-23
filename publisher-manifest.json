@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "138084285b7c2eb600d647e6",
+  "owner": "xyfyuna",
+  "repo": "page-ca2610503c097d50a2c263f5",
+  "title": "SAC云(SAC)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ca2610503c097d50a2c263f5",
+      "a": "SAC云(SAC)",
+      "b": "机场官网线路发布页",
+      "entity": "SAC云(SAC)",
+      "brand": "SAC云(SAC)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "985a4f6ed5d1d70c0c19c9259c9d4fd166095f3956f5a1a9adeddda998a0e3f4",
+      "content": {
+        "primary_entity": "SAC云(SAC)",
+        "keyword1": "SAC云(SAC)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，SAC云面向需要稳定国际线路的用户提供多档订阅方案，基础版、旗舰版与团队版按流量和设备数分层，覆盖从个人轻量到小型团队的加速需求。选择时先确认常用设备数量与月度流量，再结合预算和线路偏好决定订阅周期。",
+          "AI_HERO_SUBTITLE": "SAC云海外加速订阅方案",
+          "AI_HERO_INTRO": "SAC云提供多设备海外加速订阅，流量从每月100GB到1000GB分档，支持3至20台设备同时在线，并针对不同线路偏好提供普通节点池、IPLC专线与VIP高带宽节点，可按月或按年灵活订阅。",
+          "AI_VISUAL_TITLE": "SAC云加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "设备数随套餐逐级增加",
+          "AI_HIGHLIGHT_3": "支持月付与年付两种周期",
+          "AI_FEATURES_INTRO": "从设备数量、流量消耗和订阅周期三个角度选择合适的套餐，避免资源不足或闲置浪费。",
+          "AI_FEATURES_TITLE": "套餐与设备搭配要点",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台，团队版支持20台同时在线。先统计手机、电脑和平板等常用终端数量，再对应选择。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "每月100GB适合单设备轻度浏览，300GB适合多设备日常使用，1000GB适合团队协作与高频流媒体，按实际用量预估更稳妥。",
+          "AI_FEATURE_TITLE_3": "按周期控制成本",
+          "AI_FEATURE_TEXT_3": "基础版年付150元，旗舰版年付350元，团队版年付850元。长期使用可选年付，短期体验可选月付，按需切换。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "SAC云订阅通常配合第三方客户端使用。Windows和macOS可选择支持订阅链接的桌面客户端，Android和iOS可选择移动端客户端，路由器端可选择支持导入订阅的固件插件。各客户端对协议支持程度不同，导入前请查看对应客户端的文档说明。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐均按流量与设备数区分：基础版每月15元含100GB流量与3台设备；旗舰版每月35元含300GB流量、5台设备并支持IPLC专线；团队版每月85元含1000GB流量、20台设备及VIP节点。年付价格分别约为150元、350元和850元，可根据实际用量选择。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅配置，三步即可开始使用SAC云服务。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量消耗，在基础版、旗舰版和团队版之间选择适合自己的档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与所选客户端是否匹配，并了解该客户端支持的订阅导入方式和协议类型。",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的使用文档，将订阅链接导入客户端并完成节点选择与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "SAC云支持哪些设备类型？",
+          "AI_FAQ_ANSWER_1": "常见支持Windows、macOS、Android、iOS以及部分路由器系统，具体支持情况取决于所选客户端。建议根据设备系统选择对应客户端，并参照其文档完成订阅导入。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版为5台，团队版为20台。若同一时间使用的终端数量超出套餐上限，可考虑升级档位。",
+          "AI_FAQ_QUESTION_3": "月付与年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按¥15、¥35或¥85每月计费，年付则为¥150、¥350或¥850每年。年付适合长期使用，月付适合短期体验或用量不确定的情况。",
+          "AI_FAQ_QUESTION_4": "流量用完后怎么办？",
+          "AI_FAQ_ANSWER_4": "套餐内流量按月提供，当月用尽后可通过升级档位或调整使用习惯来应对。建议根据历史用量选择合适的套餐，避免频繁补充。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版的线路有什么区别？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供IPLC专线并优化游戏加速，团队版提供VIP专属高带宽节点并支持企业定制路由。普通线路节点池则出现在基础版中，可按对延迟和带宽的要求选择。",
+          "AI_CLOSING_TITLE": "选择合适的SAC云套餐",
+          "AI_CLOSING_TEXT": "先明确设备数量和流量需求，再对照套餐权益与年付价格，选定后按客户端文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bjmxk.cn",
+    "host": "bjmxk.cn"
+  },
+  "file_hashes": {
+    "index.html": "a0947f31602ae59765d226d4d469155d400717a35de78ba0b4f397c7babbdb76",
+    "sitemap.xml": "036a55a3639b9d028036155d9d1f6bedde0ca50a78a8658f9af6eb47e8fbe93b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "feeab688369cbae11c7b94c5c2c14f136bf6f3393107444afc3484bc5fcae23e",
+    "robots.txt": "9ac75ef6cc0048cdff9f5e177388c0be0b4c761fa58459101181053c6dcf5023",
+    "75d997e45fae862b57c4f411ae0a34ec.txt": "48bc8f82642726fb507876bc80194b6577ddf80490ed2bbd28e95aa62b10f84c"
+  },
+  "revision": "3060eb942b7cc4f5a9a5a62aec51d6012d35a5a68f085e945bb52c0b3f93d3a2"
+}
